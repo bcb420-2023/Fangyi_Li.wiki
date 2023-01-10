@@ -1,5 +1,5 @@
 # Tasks
-* Create your own Docker image built from the course base docker image [bcb420-base-imag Links to an external site.](https://q.utoronto.ca/(https//hub.docker.com/repository/docker/risserlin/bcb420-base-image).
+* Create your own Docker image built from the course base docker image [bcb420-base-imag](https//hub.docker.com/repository/docker/risserlin/bcb420-base-image).
 * Add additional libraries to the image:
   * [DESeq2Links](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
   * [pheatmapLinks](https://cran.r-project.org/web/packages/pheatmap/pheatmap.pdf)
