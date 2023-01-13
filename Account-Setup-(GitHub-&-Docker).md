@@ -1,7 +1,8 @@
 # Objectives
+1. Setup GitHub for the course 
 1. Learn about Docker (recordings, slides, notes)
-1. Setup Docker on the computer
-1. Finish Assignment - Account Set up by 1pm 2023-01-13
+1. Setup Docker on my computer
+1. Finish **Assignment - Account Set up** by 1pm 2023-01-13
  
 | Duration |  |
 | - | - |
@@ -10,21 +11,25 @@
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-xx-xx |
 
-# 1 Introduction to Docker
-[Link to download and install Docker](https://www.docker.com/products/docker-desktop/)
+# 1 GitHub Setup Procedure
+1. Submit issue in the Student Wiki repo with GitHub name
+1. Set up my Student Wiki Page in the new added repo.
+1. Start my course journal on my repo wiki.
 
-## 1.1 Vocabulary
+# 2 Introduction to Docker
+
+## 2.1 Vocabulary
 * _Docker_ is a container platform similar to the virtual machine but better.
 * _Container_ is an instance of an image. There can be multiple containers derived from the same image. If you need to update it, simply rebuild the image and relaunch a new container.
 * _Image_ is the container blueprint. It contains everything the container needs to run.
 * _Dockerfile_ is a description of everything that is needed for the image and a set of commands to create the image.
 
-## 1.2 Pros of Docker for Bioinformatics 
+## 2.2 Pros of Docker for Bioinformatics 
 * Allows you to create environments to run bioinformatics pipelines. 
 * Create a consistent environment to use for your pipelines.  
 * Test modifications to the pipeline **without disrupting your current set** up. 
 
-## 1.3 Dockefile Commands
+## 2.3 Dockefile Commands
 | Command Name | Usage |
 | - | - |
 | `FROM` | Which operating system to start from. What is your base. |
@@ -33,7 +38,7 @@
 | `CMD` | to specify default parameters for the container |
 | `ENTRYPOINT` | specify scripts to be run at image creation |
 
-## 1.4 Docker Basics
+## 2.4 Docker Basics
 Example code:
 ```
 docker run -e PASSWORD=changeit
@@ -67,10 +72,10 @@ docker run -e PASSWORD=changeit
   * `risserlin/bcb420-base-image:winter2023`
   * The command will first look to see if the image is already in your set of images associated with your docker. It will then look for the image on the docker hub.
 
-# 2 Docker Setup Tutorial
+# 3 Docker Setup Procedure
 1. Download and install [Docker](https://www.docker.com/products/docker-desktop/)
 1. Test Docker installation with `docker run hello-world`
-1. Open a terminal and input the example code
+1. Open a terminal and input the example code:
 ```
 docker run -e PASSWORD=changeit
     -v "$(pwd)":/home/rstudio/projects
@@ -79,6 +84,7 @@ docker run -e PASSWORD=changeit
 ```
 4. Open a browser and go to `localhost:8787`
 1. Enter credentials `username: rstudio` and `password: changeit`
+1. Test by creating a test file under the project directory
 
 
 # Conclusion
