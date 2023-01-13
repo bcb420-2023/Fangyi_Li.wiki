@@ -3,7 +3,7 @@ Welcome to the Fangyi_Li Wiki!
 * Contact me @ [fangyi.li@mail.utoronto.ca](fangyi.li@mail.utoronto.ca)
 
 # Homework Assignments (Journal Entries)
-1. [Docker Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/Docker-Setup)
+1. [Account Setup (GitHub & Docker)](https://github.com/bcb420-2023/Fangyi_Li/wiki/Account-Setup-(GitHub-&-Docker))
 2. Annotation Sources
 3. G:Profiler
 4. GSEA
