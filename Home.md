@@ -7,7 +7,7 @@ Welcome to the Fangyi_Li Wiki!
 2. Annotation Sources
 3. G:Profiler
 4. GSEA
-5. Insights!
+5. [Insights!](https://github.com/bcb420-2023/Fangyi_Li/wiki/Insights!)
 
 # Insights!
 
