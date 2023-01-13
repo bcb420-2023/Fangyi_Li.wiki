@@ -1,8 +1,8 @@
 # Objectives
-1. Setup GitHub for the course 
-1. Learn about Docker (recordings, slides, notes)
-1. Setup Docker on my computer
-1. Finish **Assignment - Account Set up** by 1pm 2023-01-13
+- [x] Setup GitHub for the course 
+- [x] Learn about Docker (recordings, slides, notes)
+- [ ] Setup Docker on my computer
+- [ ] Finish **Assignment - Account Set up** by 1pm 2023-01-13
  
 | Duration |  |
 | - | - |
@@ -73,7 +73,7 @@ docker run -e PASSWORD=changeit
   * The command will first look to see if the image is already in your set of images associated with your docker. It will then look for the image on the docker hub.
 
 # 3 Docker Setup Procedure
-1. Download and install [Docker](https://www.docker.com/products/docker-desktop/)
+1. Download and install [Docker](https://www.docker.com/products/docker-desktop/). Follow the [R Refresher - 2.8 Install Docker](https://bcb420-2023.github.io/R_basics/r-install.html#r_docker) procedure.
 2. Open a Windows PowerShell and use the `cd` command to navigate to the directory where I plan on keeping all my code
 3. Run the following command (for Windows):
   ```
@@ -84,10 +84,12 @@ docker run -e PASSWORD=changeit
 docker: error during connect: This error may indicate that the docker daemon is not running.: Post "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/containers/create": open //./pipe/docker_engine: The system cannot find the file specified.
 See 'docker run --help'.
 ```
-5. Realize the problem might be that Docker stuck on Engine Starting mode
+5. Realize the problem might be that Docker is stuck on _Engine starting_ mode forever
 
 **Troubleshooting Tried:**
-* Tried OverStackflow answer [Docker forever in "Docker is starting.." at Windows task](https://stackoverflow.com/questions/43041331/docker-forever-in-docker-is-starting-at-windows-task). Did not work.
+* Tried OverStackflow's answer [Docker cannot start on Windows](https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows). Did not work. Docker's mode changed to _Engine running_ and said `Unable to calculate image disk size`. Tried the sample code again, but the error became `docker: Error response from daemon: open \\.\pipe\docker_engine_windows: The system cannot find the file specified.`.
+* Tried OverStackflow's answer [Error response from daemon: open \\.\pipe\docker_engine_linux: The system cannot find the file specified](https://stackoverflow.com/questions/63330590/error-response-from-daemon-open-pipe-docker-engine-linux-the-system-cannot) to restart Docker and retried the sample code. Did not work. Still got the same error above.
+* Tried OverStackflow's answer [Docker forever in "Docker is starting.." at Windows task](https://stackoverflow.com/questions/43041331/docker-forever-in-docker-is-starting-at-windows-task). Did not work.
 * Tried both [Install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install#step-4---download-the-linux-kernel-update-package) and [Manual installation steps for older versions of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-3---enable-virtual-machine-feature). Did not work.
 * Tried reinstalling Docker Desktop. Did not work.
 
