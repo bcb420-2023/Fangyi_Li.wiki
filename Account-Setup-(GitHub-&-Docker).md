@@ -86,7 +86,7 @@ See 'docker run --help'.
 ```
 5. Realize the problem might be that Docker is stuck on _Engine starting_ mode forever
 
-**Troubleshooting Tried:**
+**Troubleshooting Tried (Windows 10):**
 * Tried OverStackflow's answer [Docker cannot start on Windows](https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows). Did not work. Docker's mode changed to _Engine running_ and said `Unable to calculate image disk size`. Tried the sample code again, but the error became `docker: Error response from daemon: open \\.\pipe\docker_engine_windows: The system cannot find the file specified.`.
 * Tried OverStackflow's answer [Error response from daemon: open \\.\pipe\docker_engine_linux: The system cannot find the file specified](https://stackoverflow.com/questions/63330590/error-response-from-daemon-open-pipe-docker-engine-linux-the-system-cannot) to restart Docker and retried the sample code. Did not work. Still got the same error above.
 * Tried OverStackflow's answer [Docker forever in "Docker is starting.." at Windows task](https://stackoverflow.com/questions/43041331/docker-forever-in-docker-is-starting-at-windows-task). Did not work.
