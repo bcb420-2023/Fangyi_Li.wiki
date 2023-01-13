@@ -75,12 +75,10 @@ docker run -e PASSWORD=changeit
 # 3 Docker Setup Procedure
 1. Download and install [Docker](https://www.docker.com/products/docker-desktop/)
 1. Test Docker installation with `docker run hello-world`
-1. Open a terminal and input the example code:
+1. Open a Windows terminal and use the `cd` command to navigate to the directory where I plan on keeping all my code
+1. Run the following command (for Windows):
 ```
-docker run -e PASSWORD=changeit
-    -v "$(pwd)":/home/rstudio/projects
-    -p 8787:8787
-    risserlin/bcb420-base-image:winter2023
+docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
 ```
 4. Open a browser and go to `localhost:8787`
 1. Enter credentials `username: rstudio` and `password: changeit`
