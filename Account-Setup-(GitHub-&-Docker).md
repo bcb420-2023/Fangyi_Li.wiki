@@ -74,15 +74,27 @@ docker run -e PASSWORD=changeit
 
 # 3 Docker Setup Procedure
 1. Download and install [Docker](https://www.docker.com/products/docker-desktop/)
-1. Test Docker installation with `docker run hello-world`
-1. Open a Windows terminal and use the `cd` command to navigate to the directory where I plan on keeping all my code
-1. Run the following command (for Windows):
+2. Open a Windows PowerShell and use the `cd` command to navigate to the directory where I plan on keeping all my code
+3. Run the following command (for Windows):
+  ```
+  docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
+  ```
+4. It Looks like having errors that the Docker is not running
 ```
-docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
+docker: error during connect: This error may indicate that the docker daemon is not running.: Post "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/containers/create": open //./pipe/docker_engine: The system cannot find the file specified.
+See 'docker run --help'.
 ```
-4. Open a browser and go to `localhost:8787`
-1. Enter credentials `username: rstudio` and `password: changeit`
-1. Test by creating a test file under the project directory
+5. Realize the problem might be that Docker stuck on Engine Starting mode
+
+**Troubleshooting Tried:**
+* Tried OverStackflow answer [Docker forever in "Docker is starting.." at Windows task](https://stackoverflow.com/questions/43041331/docker-forever-in-docker-is-starting-at-windows-task). Did not work.
+* Tried both [Install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install#step-4---download-the-linux-kernel-update-package) and [Manual installation steps for older versions of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-3---enable-virtual-machine-feature). Did not work.
+* Tried reinstalling Docker Desktop. Did not work.
+
+Unfinished procedure:
+*  Open a browser and go to `localhost:8787`
+*  Enter credentials `username: rstudio` and `password: changeit`
+*  Test by creating a test file under the project directory
 
 
 # Conclusion
