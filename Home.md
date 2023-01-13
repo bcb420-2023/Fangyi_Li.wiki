@@ -1,11 +1,13 @@
 # About Me
-My name is Fangyi Li. Welcome to my BCB420 Wiki! 
+Welcome to the Fangyi_Li Wiki! 
+* Contact me @ [fangyi.li@mail.utoronto.ca](fangyi.li@mail.utoronto.ca)
 
 # Homework Assignments (Journal Entries)
-* [Docker](https://github.com/bcb420-2023/Fangyi_Li/wiki/Docker)
-* Annotation Sources
-* G:Profiler
-* GSEA
+1. [Docker Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/Docker)
+2. Annotation Sources
+3. G:Profiler
+4. GSEA
+5. Insights!
 
 # Insights!
 
