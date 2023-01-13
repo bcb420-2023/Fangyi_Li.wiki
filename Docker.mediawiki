@@ -1,0 +1,56 @@
+__TOC__
+
+= Objectives =
+== Duration == 
+Initial estimate: 1 hr <br>
+Hours took: <br>
+Start date: <br>
+Finish date: <br>
+
+= What is Docker? =
+[https://www.docker.com/products/docker-desktop/ Link to download and install Docker]
+
+== Vocabulary ==
+* ''Docker'' is a container platform similar to the virtual machine but better.
+* ''Container'' is an instance of an image. There can be multiple containers derived from the same image. If you need to update it, simply rebuild the image and relaunch a new container.
+* ''Image'' is the container blueprint. It contains everything the container needs to run.
+* ''Dockerfile'' is a description of everything that is needed for the image and a set of commands to create the image.
+
+== Pros of Docker for Bioinformatics ==
+* Allows you to create environments to run bioinformatics pipelines. 
+* Create a consistent environment to use for your pipelines.  
+* Test modifications to the pipeline '''without disrupting your current set''' up. 
+
+== Dockefile Commands ==
+{|
+!width="50%"| Command Name
+!width="50%"| Usage
+|-
+| <code>FROM</code>
+| which operating system to start from. What is your base.
+|-
+| <code>RUN</code>
+| execute a given command
+|-
+| <code>COPY</code>
+| copy local files into the new container
+|-
+| <code>CMD</code>
+| to specify default parameters for the container
+|-
+| <code>ENTRYPOINT</code>
+| specify scripts to be run at image creation
+|}
+
+== Volumes ==
+* Files written to a directory on the container will not remain on the container once it has been stopped.
+* But keeping files between runs and sharing information between containers is very useful.
+* Volumes offer a mechanisms to store results from a container. Mapping a drive from the host machine to a drive on the container. Files written to the mapped drive on the container will persist on the host machine.
+* Volumes are defined at runtime when the container is initially created.
+
+<code>
+docker run -e PASSWORD=changeit
+-v
+</code>
+
+= References = 
