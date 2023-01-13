@@ -7,7 +7,7 @@
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 1 |
-| Time Taken (hr) | x |
+| Time Taken (hr) | 5 |
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-xx-xx |
 
