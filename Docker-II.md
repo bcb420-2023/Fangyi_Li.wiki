@@ -1,14 +1,5 @@
-## Table of Contents
-- [Objectives](#objectives)
-  * [Duration](#duration)
-- [1 Introduction to Docker](#1-introduction-to-docker)
-  * [Vocabulary](#vocabulary)
-  * [Pros of Docker for Bioinformatics](#pros-of-docker-for-bioinformatics)
-  * [Dockefile Commands](#dockefile-commands)
-  * [Volumes](#volumes)
-- [References](#references)
-
 # Objectives 
+Study Docker, a useful tool for clean workflow.
 ## Duration
 Initial estimate: 1 hr <br>
 Hours took: <br>
@@ -61,7 +52,15 @@ docker run -e PASSWORD=changeit
   * Volumes offer a mechanisms to store results from a container. Mapping a drive from the host machine to a drive on the container. Files written to the mapped drive on the container will persist on the host machine.
   * Volumes are defined at runtime when the container is initially created.
 
+* Port Forwarding
+  * `-p 8787:8787`
+  * By default the container is self-contained, with no communication with the host or any other containers.
+  * In order to open communication you can map a port in the container to the host.
+  * To access the container:
+    * Open a browser and go to `localhost:8787`
+
 * Image Association
   * `risserlin/bcb420-base-image:winter2023`
+  * The command will first look to see if the image is already in your set of images associated with your docker. It will then look for the image on the docker hub.
 
 # References
