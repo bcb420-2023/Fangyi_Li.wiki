@@ -1,10 +1,14 @@
-# Objectives 
-Study Docker, a useful tool for clean workflow.
-## Duration
-Initial estimate: 1 hr <br>
-Hours took: <br>
-Start date: <br>
-Finish date: <br>
+# Objectives
+1. Learn about Docker (recordings, slides, notes)
+1. Setup Docker on the computer
+1. Finish Assignment - Account Set up by 1pm 2023-01-13
+ 
+| Duration |  |
+| - | - |
+| Time Estimated (hr) | 1 |
+| Time Taken (hr) | x |
+| Date Started | 2023-01-11 |
+| Date Completed | 2023-xx-xx |
 
 # 1 Introduction to Docker
 [Link to download and install Docker](https://www.docker.com/products/docker-desktop/)
@@ -22,7 +26,7 @@ Finish date: <br>
 
 ## 1.3 Dockefile Commands
 | Command Name | Usage |
-| --- | ----------- |
+| - | - |
 | `FROM` | Which operating system to start from. What is your base. |
 | `RUN` | execute a given command |
 | `COPY` | copy local files into the new container |
@@ -62,5 +66,7 @@ docker run -e PASSWORD=changeit
 * Image Association
   * `risserlin/bcb420-base-image:winter2023`
   * The command will first look to see if the image is already in your set of images associated with your docker. It will then look for the image on the docker hub.
+
+# Conclusion
 
 # References
