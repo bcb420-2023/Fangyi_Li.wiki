@@ -1,15 +1,15 @@
 # Objectives
 - [x] Setup GitHub for the course 
 - [x] Learn about Docker (recordings, slides, notes)
-- [ ] Setup Docker on my computer
-- [ ] Finish **Assignment - Account Set up** by 1pm 2023-01-13
+- [x] Setup Docker on my computer
+- [x] Finish **Assignment - Account Set up** by 1pm 2023-01-13
  
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 1 |
-| Time Taken (hr) | 5 |
+| Time Taken (hr) | 7 |
 | Date Started | 2023-01-11 |
-| Date Completed | 2023-xx-xx |
+| Date Completed | 2023-02-07 |
 
 # 1 GitHub Setup Procedure
 1. Submit issue in the Student Wiki repo with GitHub name
@@ -79,12 +79,12 @@ docker run -e PASSWORD=changeit
   ```
   docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
   ```
-4. It Looks like having errors that the Docker is not running
+**It Looks like having errors that the Docker is not running**
 ```
 docker: error during connect: This error may indicate that the docker daemon is not running.: Post "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/containers/create": open //./pipe/docker_engine: The system cannot find the file specified.
 See 'docker run --help'.
 ```
-5. Realize the problem might be that Docker is stuck on _Engine starting_ mode forever
+**Realize the problem might be that Docker is stuck on _Engine starting_ mode forever**
 
 **Troubleshooting Tried (Windows 10):**
 * Tried OverStackflow's answer [Docker cannot start on Windows](https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows). Did not work. Docker's mode changed to _Engine running_ and said `Unable to calculate image disk size`. Tried the sample code again, but the error became `docker: Error response from daemon: open \\.\pipe\docker_engine_windows: The system cannot find the file specified.`.
@@ -93,12 +93,25 @@ See 'docker run --help'.
 * Tried both [Install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install#step-4---download-the-linux-kernel-update-package) and [Manual installation steps for older versions of WSL](https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-3---enable-virtual-machine-feature). Did not work.
 * Tried reinstalling Docker Desktop. Did not work.
 
-Unfinished procedure:
-*  Open a browser and go to `localhost:8787`
-*  Enter credentials `username: rstudio` and `password: changeit`
-*  Test by creating a test file under the project directory
+**Solution (for Windows 10 & AMD CPU):**
+* Download Docker and _uncheck_ the recommended version
+* Open Docker and get ["Hardware assisted virtualization and data execution protection must be enabled in the BIOS"](https://stackoverflow.com/questions/39684974/docker-for-windows-error-hardware-assisted-virtualization-and-data-execution-p) message
+* Enter UEFI BIOS Utility system setting -> Advanced -> CPU Configuration -> Enable SVM Mode (for virtualization)
+* Restart the computer and go on step 3
 
+4. Open a browser and go to `localhost:8787`
+5. Enter credentials `username: rstudio` and `password: changeit`
+6. Test by creating a test file under the project directory
 
 # Conclusion
+Finished installing Docker on my end and ready to start the course.
 
-# References
+# Reference
+* Craigloewen-Msft. (n.d.). Install WSL. Install WSL | Microsoft Learn. Retrieved January 11, 2023, from https://learn.microsoft.com/en-us/windows/wsl/install#step-4---download-the-linux-kernel-update-package 
+* Craigloewen-Msft. (n.d.). Manual installation steps for older versions of WSL. Microsoft Learn. Retrieved January 11, 2023, from https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-3---enable-virtual-machine-feature 
+* davidlee, Mohammad Amin, Stokely, Thechickenmoo, Alvi, VonC, ontherocks, Danilo Rodrigues, andicolortoo, Carlos Rafael Ramirez, Grigory Bogush, piatkosia, devendra, navule, Sergei, Isaac Vidrine, Mariusz, A A, Orkhan M., … Karam Eqhash. (1964, March 1). Docker forever in "Docker is starting.." at Windows Task. Stack Overflow. Retrieved January 11, 2023, from https://stackoverflow.com/questions/43041331/docker-forever-in-docker-is-starting-at-windows-task 
+* Download Docker Desktop. Docker. (2023, January 23). Retrieved January 11, 2023, from https://www.docker.com/products/docker-desktop/ 
+* Jim, veben, Pradeep Sanjeewa, Jdoe, javasenior, Hanamant Jadhav, Thinh Turbo, Manuel Larrota, MayankGaur, RLD, ayunami2000, naveen dahiyanaveen, ivangretsky, RahulG, Prabhat Maurya, mabdullahse, raven404, Prasanth Louis, cela, … Karobwe. (1963, October 1). Docker cannot start on windows. Stack Overflow. Retrieved January 11, 2023, from https://stackoverflow.com/questions/40459280/docker-cannot-start-on-windows 
+* Julien, Silverstorm, Lavekush Agrawal, EdwinN1337, Ali Yıldızöz, Marc, Yahya Hussein, Forrest Murray, piyush gautam, Vamshi Krishna, friism, Rizwan, Mounir bkr, aph5, H35am, MGreenfield, steven, Poly Hamza, DINA TAKLIT, … Mushfiqur Rahman. (1963, September 1). Docker for windows error: "hardware assisted virtualization and data execution protection must be enabled in the BIOS". Stack Overflow. Retrieved January 11, 2023, from https://stackoverflow.com/questions/39684974/docker-for-windows-error-hardware-assisted-virtualization-and-data-execution-p 
+* Satapathy, S., Sangita Satapathy, JanBrus, Dhruv Mehta, questionto42, Chandrika DS, supernova, Michiel Pater, Tata E, user15751305, khaled abdalmoaty, Gosha Dolganov, Hassan Shamshir, Kartik Malik, Nikita Koksharov, Bill Jameson, Kiran Maharjan, Furki4_4, Pouria Saleh, … duraisaravnan. (1967, July 1). Error response from daemon: Open \\.\pipe\docker_engine_linux: The system cannot find the file specified. Stack Overflow. Retrieved January 11, 2023, from https://stackoverflow.com/questions/63330590/error-response-from-daemon-open-pipe-docker-engine-linux-the-system-cannot 
+* Steipe, B. (n.d.). BCB420 - Computational System Biology. R - Basics. Retrieved January 11, 2023, from https://bcb420-2023.github.io/R_basics/ 
