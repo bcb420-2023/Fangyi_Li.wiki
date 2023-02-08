@@ -10,6 +10,9 @@ This is used for storing insights during the course.
 
 # Headers
 
+# Docker
+Docker is a virtual machine on top of our operating system and requires CPU virtualization, a permission that must be granted by entering BIOS.
+
 # Conclusion
 
 # References
