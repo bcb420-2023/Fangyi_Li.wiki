@@ -19,7 +19,7 @@ GEO ID: [GSE89225](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89225)
 
 Dataset Name (& Link to the Paper): [Regulatory T Cells Exhibit Distinct Features in Human Breast Cancer](https://pubmed.ncbi.nlm.nih.gov/27851913/)
 
-Uploaded to Student Wiki page by Sunday, February 12th.
+Updated to Student Wiki page by Sunday, February 12th.
 
 # 2 Clean the Data and Map to HUGO Symbols
 
