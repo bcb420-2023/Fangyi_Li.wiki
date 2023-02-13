@@ -14,8 +14,8 @@ JE4 - GSEA
 JE5 - [Insights!](https://github.com/bcb420-2023/Fangyi_Li/wiki/Insights!)
 
 # Assignments
-A1 - [Data set selection and initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
+A1 - [Data Set Selection and Initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
 
-A2 - Differential Gene expression and Preliminary ORA
+A2 - Differential Gene Expression and Preliminary ORA
 
-A3 - Data set Pathway and Network Analysis 
+A3 - Data Set Pathway and Network Analysis 
