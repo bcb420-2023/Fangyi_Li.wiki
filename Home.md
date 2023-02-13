@@ -3,7 +3,7 @@ Welcome to the Fangyi_Li Wiki!
 * Contact me @ [fangyi.li@mail.utoronto.ca](fangyi.li@mail.utoronto.ca)
 
 # Journal Entries
-JE1 - [Account Setup (GitHub & Docker)](https://github.com/bcb420-2023/Fangyi_Li/wiki/Account-Setup-(GitHub-&-Docker))
+JE1 - [Account Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE-%231-Account-Setup)
 
 JE2 - Annotation Sources
 
