@@ -1,16 +1,17 @@
 # Objectives 
 - [x] Select the data set
-- [ ] Clean the data set
-- [ ] Map to HUGO symbols
-- [ ] Apply normalization
-- [ ] Questions answered
-- [ ] Upload .rmd file to GitHub
+- [x] Clean the data set
+- [x] Map to HUGO symbols
+- [x] Apply normalization
+- [x] Questions answered
+- [x] Upload .rmd, .html and .bib file to GitHub
 - [ ] Final checking (.rmd file, compiling on Docker, HTML...)
+- [ ] Finish journal
   
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 10 |
-| Time Taken (hr) | 5 |
+| Time Taken (hr) | 15 |
 | Date Started | 2023-02-12 |
 | Date Completed | 2023-02-14 |
 
