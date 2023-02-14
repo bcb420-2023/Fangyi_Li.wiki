@@ -6,7 +6,7 @@
 - [x] Questions answered
 - [x] Upload .rmd, .html and .bib file to GitHub
 - [x] Final checking (.rmd file, compiling on Docker, HTML...)
-- [ ] Finish assignment and journal by **2023-02-14 20:00**
+- [x] Finish assignment and journal by **2023-02-14 20:00**
   
 | Duration |  |
 | - | - |
@@ -292,25 +292,31 @@ There is a significant difference between the original and normalized data sets.
 
 # 4 Interpret, and Document
 ## 4.1 Questions
-### What are the control and test conditions of the dataset?
+* What are the control and test conditions of the dataset?
+
 The control conditions are cells and tissues' environments (e.g. treatment, growth and extraction protocol). The test conditions are different cells (regulatory T cells and conventional CD4 T cells) and different tissues (tumor, normal breast parenchyma, peripheral blood).
 
-### Why is the dataset of interest to you?
+* Why is the dataset of interest to you?
+
 Breast cancer was my first genetic topic in high school and is closely related to gene mutations. This data set belongs to a published paper within ten years and contains detailed data labelling and a reasonable sample size for personal analysis.
 
-### Were there expression values that were not unique for specific genes? How did you handle these?
+* Were there expression values that were not unique for specific genes? How did you handle these?
+
 I checked each Ensembl gene id's frequency to eliminate duplicated genes. There was no duplicated gene, but I removed 5 invalid Ensembl gene ids in section *2.2 Clean the Data Set*.
 
-### Were there expression values that could not be mapped to current HUGO symbols?
+* Were there expression values that could not be mapped to current HUGO symbols?
+
 Yes, 642 (~3.6%) Ensembl gene ids could not be mapped to current HUGO symbols. I cannot check their potential HUGO symbols since the data set lacks a column for gene names. However, I decided to keep them in the data set since they might be helpful for future analysis.
 
-### How many outliers were removed?
+* How many outliers were removed?
+
 45,727 outliers have been removed from the data set according to edgeR protocol about low-count features. Filtering details are shown in section *2.2 Clean the Data Set*.
 
-### How did you handle replicates?
+* How did you handle replicates?
+
 I checked for replicates in sections *2.2 Clean the Data Set* and *2.3 Map to HUGO Symbols*, and there were none.
 
-### What is the final coverage of your dataset?
+* What is the final coverage of your dataset?
 The final coverage of the data set is 17,950 genes and 34 samples (10 patients).
 
 # 5 `.bib` 
@@ -340,7 +346,7 @@ If you want to connect and upload your local files to GitHub, you need to get a 
 * *When trying to git push, use the original username and the given code as the password*
 
 # Conclusion
-I chose my data set, cleaned it, and normalized it in this assignment. Now, my data set is ready for future assignments.
+I chose my data set, cleaned it, and normalized it in this assignment. Now, my data set is ready for future assignments. RMarkdown formating takes more time than I thought.
 
 # References
 * Chen, Yunshun, Aaron A T Lun, and Gordon K Smyth. 2016. “From Reads to Genes to Pathways: Differential Expression Analysis of RNA-Seq Experiments Using Rsubread and the edgeR Quasi-Likelihood Pipeline.” F1000Research 5: 1438. https://doi.org/10.12688/f1000research.8987.2.
