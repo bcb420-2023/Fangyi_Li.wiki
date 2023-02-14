@@ -42,3 +42,4 @@ If you want to connect and upload your local files to GitHub, you need to get a 
 # Conclusion
 
 # References
+* Isserlin, Ruth. 2023. “BCB420 Lecture 7 Notes about RMarkdown.” https://q.utoronto.ca/courses/294979/files/24035549?module_item_id=4448907.
