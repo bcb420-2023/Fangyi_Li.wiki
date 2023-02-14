@@ -290,6 +290,24 @@ limma::plotMDS(normalized_tcell_exp[, 3:36],
 ```
 There is a significant difference between the original and normalized data sets. After normalization, the NBP group clusters to the left, and the tumor group clusters in the middle. Check the HTML for the actual figure.
 
+## 3.5 Dispersion
+Graph the biological coefficient of variation (BCV) for genes.
+```{r}
+model_design <- model.matrix(~samples$patients + samples$tissue_type+0)
+
+disp <- edgeR::estimateDisp(d, model_design)
+edgeR::plotBCV(disp, col.tagwise = "black", col.common = "red")
+```
+
+Create a visual representation of the mean-variance relationship. 
+```{r}
+edgeR::plotMeanVar(disp, show.raw.vars = TRUE,
+                   show.tagwise.vars = TRUE,
+                   show.ave.raw.vars = TRUE,
+                   NBline = TRUE,
+                   show.binned.common.disp.vars = TRUE)
+```
+
 # 4 Interpret, and Document
 ## 4.1 Questions
 * What are the control and test conditions of the dataset?
