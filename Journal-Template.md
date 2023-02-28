@@ -1,4 +1,6 @@
 # Objectives 
+- [ ] Todo
+- [ ] Finish assignment and journal by **2023-xx-xx xx:xx**
 
 | Duration |  |
 | - | - |
