@@ -5,9 +5,9 @@ Welcome to the Fangyi_Li Wiki!
 # Journal Entries
 JE1 - [Account Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE1-Account-Setup)
 
-JE2 - Annotation Sources
+JE2 - [Annotation Sources](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE2-Annotation-Sources)
 
-JE3 - G:Profiler
+JE3 - [G:Profiler](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE3-G:Profiler)
 
 JE4 - GSEA
 
