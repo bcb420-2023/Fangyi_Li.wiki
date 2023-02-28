@@ -1,15 +1,15 @@
 # Objectives 
 - [x] Find an annotation data set
 - [x] Answer the journal questions
-- [ ] Update student wiki 
-- [ ] Finish assignment by **2023-02-28 23:59**
+- [x] Update student wiki 
+- [x] Finish assignment by **2023-02-28 23:59**
 
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 5 |
-| Time Taken (hr) | 0 |
+| Time Taken (hr) | 2 |
 | Date Started | 2023-02-27 |
-| Date Completed | 2023-02-28 |
+| Date Completed | 2023-02-27 |
 
 # Ensembl
 [Ensembl website](https://www.ensembl.org/index.html?redirect=no)
