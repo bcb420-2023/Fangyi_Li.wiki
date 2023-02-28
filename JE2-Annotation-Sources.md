@@ -11,7 +11,7 @@
 | Date Started | 2023-02-27 |
 | Date Completed | 2023-02-27 |
 
-# Ensembl
+# 1 Ensembl
 [Ensembl website](https://www.ensembl.org/index.html?redirect=no)
 
 [Ensembl US east mirror website](https://useast.ensembl.org/index.html) (nearest)
@@ -22,7 +22,7 @@
 >  Ensembl tools include BLAST, BLAT, BioMart and the Variant Effect Predictor (VEP) for all supported species.
  
 
-# Questions
+# 2 Questions
 **1. What sort of data is it? What sort of information does it offer us?**
 
 Ensembl is an annotation data set containing many vertebrate genomes, like humans, mice, zebrafish, etc. It offers information on species like *genome assembly* (DNA sequence), *gene annotation* (protein-coding and non-coding genes, splice variants, etc), *comparative genomics* (homologues, gene trees, etc), *regulation* (DNA methylation, histone modifications, etc), and *variation* (short sequence variants, longer structural variants, etc). It also provides useful tools include BLAST, BLAT, BioMart and the Variant Effect Predictor (VEP) for all supported species.
