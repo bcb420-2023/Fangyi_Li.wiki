@@ -30,7 +30,7 @@ Ensembl is an annotation data set containing many vertebrate genomes, like human
 **2. When and where was it published? Was it published?**
 
 [The Ensembl project](http://web.archive.org/web/20000815203739/http://www.ensembl.org/) was started in 1999, and its website was launched in July 2000. 
-It is based at the [European Molecular Biology Laboratory's European Bioinformatics Institute](http://www.ebi.ac.uk/), which is located on the [Wellcome Genome Campus](https://www.wellcomegenomecampus.org/) in Hinxton, south of the city of Cambridge, United Kingdom. Its earliest paper, [The Ensembl genome database project](https://academic.oup.com/nar/article/30/1/38/1332872), was published in *Nucleic Acid Research* on January 1st, 2002. For more scientific publications of Ensembl, check [Ensembl publications](https://www.ensembl.org/info/about/publications.html).
+It is based at the [European Molecular Biology Laboratory's European Bioinformatics Institute](http://www.ebi.ac.uk/), which is located on the [Wellcome Genome Campus](https://www.wellcomegenomecampus.org/) in Hinxton, south of the city of Cambridge, United Kingdom. Its earliest paper, [The Ensembl genome database project](https://academic.oup.com/nar/article/30/1/38/1332872), was published in *Nucleic Acid Research* on January 1st, 2002. The latest publication was [Ensembl 2022](https://academic.oup.com/nar/article/50/D1/D988/6430486?login=false) in *Nucleic Acid Research* on January 7th, 2022. For more scientific publications of Ensembl, check [Ensembl publications](https://www.ensembl.org/info/about/publications.html).
 
 **3. Is this annotation set updated regularly or is it a static source?**
 
