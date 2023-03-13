@@ -41,7 +41,7 @@ Yes, that changed the results of GO:BP and REAC.
 Not sure...
 
 # Conclusion
-Good exercise for exploring G:Profiler.
+Good exercise for exploring _g:Profiler_.
 
 # References
 * Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). Nucleic Acids Research, 47(W1), W191–W198. https://doi.org/10.1093/nar/gkz369
