@@ -310,31 +310,32 @@ edgeR::plotMeanVar(disp, show.raw.vars = TRUE,
 
 # 4 Interpret, and Document
 ## 4.1 Questions
-* What are the control and test conditions of the dataset?
+* **What are the control and test conditions of the dataset?**
 
 The control conditions are cells and tissues' environments (e.g. treatment, growth and extraction protocol). The test conditions are different cells (regulatory T cells and conventional CD4 T cells) and different tissues (tumor, normal breast parenchyma, peripheral blood).
 
-* Why is the dataset of interest to you?
+* **Why is the dataset of interest to you?**
 
 Breast cancer was my first genetic topic in high school and is closely related to gene mutations. This data set belongs to a published paper within ten years and contains detailed data labelling and a reasonable sample size for personal analysis.
 
-* Were there expression values that were not unique for specific genes? How did you handle these?
+* **Were there expression values that were not unique for specific genes? How did you handle these?**
 
 I checked each Ensembl gene id's frequency to eliminate duplicated genes. There was no duplicated gene, but I removed 5 invalid Ensembl gene ids in section *2.2 Clean the Data Set*.
 
-* Were there expression values that could not be mapped to current HUGO symbols?
+* **Were there expression values that could not be mapped to current HUGO symbols?**
 
 Yes, 642 (~3.6%) Ensembl gene ids could not be mapped to current HUGO symbols. I cannot check their potential HUGO symbols since the data set lacks a column for gene names. However, I decided to keep them in the data set since they might be helpful for future analysis.
 
-* How many outliers were removed?
+* **How many outliers were removed?**
 
 45,727 outliers have been removed from the data set according to edgeR protocol about low-count features. Filtering details are shown in section *2.2 Clean the Data Set*.
 
-* How did you handle replicates?
+* **How did you handle replicates?**
 
 I checked for replicates in sections *2.2 Clean the Data Set* and *2.3 Map to HUGO Symbols*, and there were none.
 
-* What is the final coverage of your dataset?
+* **What is the final coverage of your dataset?**
+
 The final coverage of the data set is 17,950 genes and 34 samples (10 patients).
 
 # 5 `.bib` 
