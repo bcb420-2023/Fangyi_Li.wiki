@@ -3,19 +3,21 @@ Welcome to the Fangyi_Li Wiki!
 * Contact me @ [fangyi.li@mail.utoronto.ca](fangyi.li@mail.utoronto.ca)
 
 # Journal Entries
-JE1 - [Account Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE1-Account-Setup)
 
-JE2 - [Annotation Sources](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE2-Annotation-Sources)
+## Assignments
+* [A1 Data Set Selection and Initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
 
-JE3 - [G:Profiler](https://github.com/bcb420-2023/Fangyi_Li/wiki/JE3-G:Profiler)
+* A2 Differential Gene Expression and Preliminary ORA
 
-JE4 - GSEA
+* A3 Data Set Pathway and Network Analysis
+ 
+## Homework
+* [HW1 Account Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/HW1-Account-Setup)
 
-JE5 - [Insights!](https://github.com/bcb420-2023/Fangyi_Li/wiki/Insights!)
+* [HW2 Annotation Sources](https://github.com/bcb420-2023/Fangyi_Li/wiki/HW2-Annotation-Sources)
 
-# Assignments
-A1 - [Data Set Selection and Initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
+* [HW3 G:Profiler](https://github.com/bcb420-2023/Fangyi_Li/wiki/HW3-G:Profiler)
 
-A2 - Differential Gene Expression and Preliminary ORA
+* HW4 GSEA
 
-A3 - Data Set Pathway and Network Analysis 
+* [Insights!](https://github.com/bcb420-2023/Fangyi_Li/wiki/Insights!)
