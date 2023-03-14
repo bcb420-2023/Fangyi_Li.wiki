@@ -5,7 +5,7 @@
 - [x] Finish 4 tasks provided in Quercus
 - [x] Push files to GitHub
 - [x] Finish journal
-- [x] Finish **Homework 1 - Docker** by 1pm 2023-01-13
+- [x] Finish homework by **2023-01-13 13:00**
  
 | Duration |  |
 | - | - |
