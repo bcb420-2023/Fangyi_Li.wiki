@@ -5,14 +5,14 @@
 - [x] Finish 4 tasks provided in Quercus
 - [x] Push files to GitHub
 - [x] Finish journal
-- [x] Finish homework by **2023-01-13 13:00**
+- [x] Finish homework by **2023-01-20 23:59**
  
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 1 |
 | Time Taken (hr) | 3 |
 | Date Started | 2023-01-11 |
-| Date Completed | 2023-01-13 |
+| Date Completed | 2023-01-20 |
 
 # 1 Docker Procedure
 1. Open my `bcb420_code` folder.
