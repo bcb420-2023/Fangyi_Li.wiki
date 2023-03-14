@@ -15,7 +15,7 @@
 | Date Started | 2023-02-12 |
 | Date Completed | 2023-02-14 |
 
-# 1 Select an Expression Data Set
+# 1. Select an Expression Data Set
 GEO ID: [GSE89225](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89225)
 
 Dataset Name (& Link to the Paper): [Regulatory T Cells Exhibit Distinct Features in Human Breast Cancer](https://pubmed.ncbi.nlm.nih.gov/27851913/)
@@ -122,7 +122,7 @@ colnames(tcell_exp)[1] <- "ensembl_gene_id"
 tcell_exp[1:15, 1:5]
 ```
 
-# 2 Clean the Data and Map to HUGO Symbols
+# 2. Clean the Data and Map to HUGO Symbols
 
 ## 2.1 Define the Groups
 Three groups of data set: T cell type, tissue type and patients.
@@ -208,7 +208,7 @@ check_hgnc_counts <- sort(table(annot_tcell_exp$hgnc_symbol), decreasing = TRUE)
 table(annot_tcell_exp$hgnc_symbol)[1:5]
 ```
 
-# 3 Apply Normalization
+# 3. Apply Normalization
 ## 3.1 Trimmed Mean of M-values (TMM) Normalization
 Use lecture's TMM normalization method
 ```{r save original, message=FALSE, warning=FALSE}
@@ -308,7 +308,7 @@ edgeR::plotMeanVar(disp, show.raw.vars = TRUE,
                    show.binned.common.disp.vars = TRUE)
 ```
 
-# 4 Interpret, and Document
+# 4. Interpret, and Document
 ## 4.1 Questions
 * **What are the control and test conditions of the dataset?**
 
@@ -338,7 +338,7 @@ I checked for replicates in sections *2.2 Clean the Data Set* and *2.3 Map to HU
 
 The final coverage of the data set is 17,950 genes and 34 samples (10 patients).
 
-# 5 `.bib` 
+# 5. `.bib` 
 Create a `.bib` file in the same directory as the `.rmd` file. It auto-generates references for HTML.
 A template for lecture notes:
 ```
@@ -352,7 +352,7 @@ A template for lecture notes:
 ```
 Use google scholar to get the BibTex for a published paper!
 
-# 6 GitHub Token
+# 6. GitHub Token
 If you want to connect and upload your local files to GitHub, you need to get a GitHub token for access.
 * Setting 
 * Developer settings 
