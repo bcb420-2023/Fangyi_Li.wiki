@@ -55,7 +55,7 @@ docker run -e PASSWORD=lifangy6 --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 
 11. Push to GitHub.
 
-# 2 Easy Path for Future
+# 2 Cheatsheet for Future
 ```
 cd OneDrive\Desktop\bcb420_code
 ```
@@ -63,6 +63,12 @@ cd OneDrive\Desktop\bcb420_code
 docker run -e PASSWORD=lifangy6 --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
 ```
 username: `rstudio` and password: `lifangy6`.
+```
+git config --global user.email "fangyi.li@mail.utoronto.ca"
+```
+```
+git config --global user.name "Fangyi Li"
+```
 
 # Conclusion
 The homework prepares me to use Docker in future assignments. I also create a command cheatsheet to run Docker in the future. No more need to type them out!
