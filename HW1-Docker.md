@@ -14,7 +14,7 @@
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-01-20 |
 
-# 1 Docker Procedure
+# 1. Docker Procedure
 1. Open my `bcb420_code` folder.
 
 2. Create a new folder called `HW1_Docker`.
@@ -55,7 +55,7 @@ docker run -e PASSWORD=lifangy6 --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 
 11. Push to GitHub.
 
-# 2 Cheatsheet for Future
+# 2. Cheatsheet for Future
 ```
 cd OneDrive\Desktop\bcb420_code
 ```
