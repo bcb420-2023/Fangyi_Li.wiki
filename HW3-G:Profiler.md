@@ -10,7 +10,7 @@
 | Date Started | 2023-02-27 |
 | Date Completed | 2023-03-07 |
 
-# 1 Questions
+# 1. Questions
 **1. What is the top term returned in each data source?**
 * **GO:BP**: GO:0002376 immune system process
 * **REAC**: REAC:R-HSA-168256 Immune System
