@@ -2,7 +2,6 @@
 - [x] Setup GitHub for the course 
 - [x] Learn about Docker (recordings, slides, notes)
 - [x] Setup Docker on my computer
-- [x] Finish **Assignment - Account Set up** by 1pm 2023-01-13
  
 | Duration |  |
 | - | - |
