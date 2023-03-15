@@ -9,6 +9,22 @@ This is used for storing insights during the course.
 | Date Completed | 2023-xx-xx |
 
 # Headers
+# Command Cheatsheet
+```
+cd OneDrive\Desktop\bcb420_code
+```
+```
+docker run -e PASSWORD=lifangy6 --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
+```
+username: `rstudio` 
+
+password: `lifangy6`
+```
+git config --global user.email "fangyi.li@mail.utoronto.ca"
+```
+```
+git config --global user.name "Fangyi Li"
+```
 
 # Docker
 Docker is a virtual machine on top of our operating system and requires CPU virtualization, a permission that must be granted by entering BIOS.
