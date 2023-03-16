@@ -10,12 +10,12 @@
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-02-07 |
 
-# 1 GitHub Setup Procedure
+# 1. GitHub Setup Procedure
 1. Submit issue in the Student Wiki repo with GitHub name
 1. Set up my Student Wiki Page in the new added repo.
 1. Start my course journal on my repo wiki.
 
-# 2 Introduction to Docker
+# 2. Introduction to Docker
 
 ## 2.1 Vocabulary
 * _Docker_ is a container platform similar to the virtual machine but better.
@@ -71,7 +71,7 @@ docker run -e PASSWORD=changeit
   * `risserlin/bcb420-base-image:winter2023`
   * The command will first look to see if the image is already in your set of images associated with your docker. It will then look for the image on the docker hub.
 
-# 3 Docker Setup Procedure
+# 3. Docker Setup Procedure
 1. Download and install [Docker](https://www.docker.com/products/docker-desktop/). Follow the [R Refresher - 2.8 Install Docker](https://bcb420-2023.github.io/R_basics/r-install.html#r_docker) procedure.
 2. Open a Windows PowerShell and use the `cd` command to navigate to the directory where I plan on keeping all my code
 3. Run the following command (for Windows):
