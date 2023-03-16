@@ -20,6 +20,6 @@ Welcome to the Fangyi_Li Wiki!
 
 * [HW3 G:Profiler](https://github.com/bcb420-2023/Fangyi_Li/wiki/HW3-G:Profiler)
 
-* HW4 GSEA
+* [HW4 GSEA](https://github.com/bcb420-2023/Fangyi_Li/wiki/HW4-GSEA)
 
 * [Insights!](https://github.com/bcb420-2023/Fangyi_Li/wiki/Insights!)
