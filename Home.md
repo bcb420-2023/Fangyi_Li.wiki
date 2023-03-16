@@ -7,7 +7,7 @@ Welcome to the Fangyi_Li Wiki!
 ## Assignments
 * [A1 Data Set Selection and Initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
 
-* A2 Differential Gene Expression and Preliminary ORA
+* [A2 Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2023/Fangyi_Li/wiki/A2-Differential-Gene-Expression-and-Preliminary-ORA)
 
 * A3 Data Set Pathway and Network Analysis
  
