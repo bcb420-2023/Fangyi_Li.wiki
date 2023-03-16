@@ -7,7 +7,7 @@
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 20 |
-| Time Taken (hr) | 15.5 |
+| Time Taken (hr) | 17.5 |
 | Date Started | 2023-02-27 |
 | Date Completed | 2023-03-16 |
 
