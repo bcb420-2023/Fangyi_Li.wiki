@@ -1,6 +1,6 @@
 # About Me
 Welcome to the Fangyi_Li Wiki! 
-* Contact me @ [fangyi.li@mail.utoronto.ca](fangyi.li@mail.utoronto.ca)
+* Contact me @ `fangyi.li@mail.utoronto.ca`
 
 # Journal Entries
 
