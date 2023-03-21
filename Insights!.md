@@ -27,7 +27,7 @@ git config --global user.name "Fangyi Li"
 ```
 
 # Docker
-Docker is a virtual machine on top of our operating system and requires CPU virtualization, a permission that must be granted by entering BIOS.
+Docker is a virtual machine on top of our operating system and requires CPU virtualization, a permission that must be granted by entering **BIOS** (in Windows 10 PC).
 
 # `.bib` 
 Create a `.bib` file in the same directory as the `.rmd` file. It auto-generates references for HTML.
@@ -55,7 +55,21 @@ If you want to connect and upload your local files to GitHub, you need to get a 
 * *It will give you a code*
 * *When trying to git push, use the original username and the given code as the password*
 
+# Download Files from GitHub
+Sometimes we want to download files from the GitHub repository, but there's no `download` button. 
+
+Here's how you could simply download any files you want from a GitHub repository:
+
+1. Click on the file you wish to download from GitHub to open the individual file.
+2. Right-click the `Raw` button at the top of the file.
+3. Select `Save Link As`.
+4. Choose the location on your computer where you want to save the file
+5. Select `Save`.
+
+The procedure comes from the website [GitHub Download](https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20).
+
 # Conclusion
 
 # References
+* GitKraken. (2022, November 14). GitHub download: How to download from github: Repos, folders, &amp; files. GitKraken. Retrieved March 21, 2023, from https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20. 
 * Isserlin, Ruth. 2023. “BCB420 Lecture 7 Notes about RMarkdown.” https://q.utoronto.ca/courses/294979/files/24035549?module_item_id=4448907.
