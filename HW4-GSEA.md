@@ -18,6 +18,11 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * minimum geneset size of 15
 * gene set permutation
 
+# Procedure
+
+1. Register and download [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp).
+2. Download [`MesenvsImmuno_RNASeq_ranks.rnk`](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) from GitHub.
+
 # Questions
 
 1. Explain the reasons for using each of the above parameters.
