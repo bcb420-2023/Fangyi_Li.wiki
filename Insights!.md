@@ -4,7 +4,7 @@ This is used for storing insights during the course.
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 3 |
-| Time Taken (hr) | 0.75 |
+| Time Taken (hr) | 1 |
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-xx-xx |
 
