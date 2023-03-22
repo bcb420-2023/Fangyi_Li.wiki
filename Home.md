@@ -5,11 +5,11 @@ Welcome to the Fangyi_Li Wiki!
 # Journal Entries
 
 ## Assignments
-* [A1 Data Set Selection and Initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
+* [A1 Data Set Selection & Initial Processing](https://github.com/bcb420-2023/Fangyi_Li/wiki/A1-Data-Set-Selection-&-Initial-Processing)
 
-* [A2 Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2023/Fangyi_Li/wiki/A2-Differential-Gene-Expression-and-Preliminary-ORA)
+* [A2 Differential Gene Expression & Preliminary ORA](https://github.com/bcb420-2023/Fangyi_Li/wiki/A2-Differential-Gene-Expression-&-Preliminary-ORA)
 
-* A3 Data Set Pathway and Network Analysis
+* [A3 Data Set Pathway & Network Analysis](https://github.com/bcb420-2023/Fangyi_Li/wiki/A3-Data-Set-Pathway-&-Network-Analysis)
  
 ## Homework
 * [HW0 Account Setup](https://github.com/bcb420-2023/Fangyi_Li/wiki/HW0-Account-Setup)
