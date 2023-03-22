@@ -75,7 +75,7 @@ Now, we have the following files and software ready before analysis:
 | **Immunoreactive subtype** | `HALLMARK_INTERFERON_ALPHA_RESPONSE`         | 0.000   | -0.86 | -2.91 | 0.000 | 79                         | PROCR               |
 
 # Conclusion
-A nice tryout of GSEA and enrichment analysis.
+A nice tryout for GSEA and enrichment analysis.
 
 # References
 * Isserlin, Ruth. 2023. “BCB420 Lecture 10 Notes about Recap and GSEA.” https://q.utoronto.ca/courses/294979/files/24035531?module_item_id=4287872.
