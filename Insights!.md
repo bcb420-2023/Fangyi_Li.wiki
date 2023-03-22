@@ -68,8 +68,18 @@ Here's how you could simply download any files you want from a GitHub repository
 
 The procedure comes from the website [GitHub Download](https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20).
 
+# Markdown Table Generator
+
+Trying to make a nicer answer with tables?
+
+Feeling painful while making tables in Markdown?
+
+Check [Tables Generator](https://www.tablesgenerator.com/markdown_tables)!
+
+
 # Conclusion
 
 # References
 * GitKraken. (2022, November 14). GitHub download: How to download from github: Repos, folders, &amp; files. GitKraken. Retrieved March 21, 2023, from https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20. 
 * Isserlin, Ruth. 2023. “BCB420 Lecture 7 Notes about RMarkdown.” https://q.utoronto.ca/courses/294979/files/24035549?module_item_id=4448907.
+* Tables generator. (n.d.). Retrieved March 21, 2023, from https://www.tablesgenerator.com/ 
