@@ -1,5 +1,6 @@
 # Objectives 
-This is used for storing insights during the course.
+- [x] This is used for storing insights during the course
+- [ ] Course finished
 
 | Duration |  |
 | - | - |
@@ -8,8 +9,7 @@ This is used for storing insights during the course.
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-xx-xx |
 
-# Headers
-# Command Cheatsheet
+# 1. Command Cheatsheet
 ```
 cd OneDrive\Desktop\bcb420_code
 ```
@@ -26,10 +26,10 @@ git config --global user.email "fangyi.li@mail.utoronto.ca"
 git config --global user.name "Fangyi Li"
 ```
 
-# Docker
+# 2. Docker
 Docker is a virtual machine on top of our operating system and requires CPU virtualization, a permission that must be granted by entering **BIOS** (in Windows 10 PC).
 
-# `.bib` 
+# 3. `.bib` 
 Create a `.bib` file in the same directory as the `.rmd` file. It auto-generates references for HTML.
 A template for lecture notes:
 ```
@@ -43,7 +43,7 @@ A template for lecture notes:
 ```
 Use google scholar to get the BibTex for a published paper!
 
-# GitHub Token
+# 4. GitHub Token
 If you want to connect and upload your local files to GitHub, you need to get a GitHub token for access.
 * Setting 
 * Developer settings 
@@ -55,7 +55,7 @@ If you want to connect and upload your local files to GitHub, you need to get a 
 * *It will give you a code*
 * *When trying to git push, use the original username and the given code as the password*
 
-# Download Files from GitHub
+# 5. Download Files from GitHub
 Sometimes we want to download files from the GitHub repository, but there's no `download` button. 
 
 Here's how you could simply download any files you want from a GitHub repository:
@@ -68,7 +68,7 @@ Here's how you could simply download any files you want from a GitHub repository
 
 The procedure comes from the website [GitHub Download](https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20).
 
-# Markdown Table Generator
+# 6. Markdown Table Generator
 
 Trying to make a nicer answer with tables?
 
@@ -78,6 +78,7 @@ Check [Tables Generator](https://www.tablesgenerator.com/markdown_tables)!
 
 
 # Conclusion
+It's been a good journey.
 
 # References
 * GitKraken. (2022, November 14). GitHub download: How to download from github: Repos, folders, &amp; files. GitKraken. Retrieved March 21, 2023, from https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20. 
