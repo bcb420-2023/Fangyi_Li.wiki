@@ -76,11 +76,19 @@ Feeling painful while making tables in Markdown?
 
 Check [Tables Generator](https://www.tablesgenerator.com/markdown_tables)!
 
+# 7. `.rnk` File
+A new data format for GSEA!
+
+> The RNK file contains a single, rank ordered gene list (not gene set) in a tab-delimited text format with each gene on a new line. It is used when you have a pre-ordered ranked list that you want to analyze with GSEA.
+
+![image](https://user-images.githubusercontent.com/90292683/227740254-3b002a62-e362-48e4-afc9-fac5c52b9aef.png)
+
 
 # Conclusion
 It's been a good journey.
 
 # References
+* Data formats. GeneSetEnrichmentAnalysisWiki RSS. (n.d.). Retrieved March 25, 2023, from https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats 
 * GitKraken. (2022, November 14). GitHub download: How to download from github: Repos, folders, &amp; files. GitKraken. Retrieved March 21, 2023, from https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20. 
 * Isserlin, Ruth. 2023. “BCB420 Lecture 7 Notes about RMarkdown.” https://q.utoronto.ca/courses/294979/files/24035549?module_item_id=4448907.
 * Tables generator. (n.d.). Retrieved March 21, 2023, from https://www.tablesgenerator.com/ 
