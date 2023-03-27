@@ -76,7 +76,7 @@ Feeling painful while making tables in Markdown?
 
 Check [Tables Generator](https://www.tablesgenerator.com/markdown_tables)!
 
-# 7. `.rnk` 
+# 7. `.rnk`
 A new data format for GSEA!
 
 > The RNK file contains a single, rank ordered gene list (not gene set) in a tab-delimited text format with each gene on a new line. It is used when you have a pre-ordered ranked list that you want to analyze with GSEA.
