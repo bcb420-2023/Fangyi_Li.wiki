@@ -5,7 +5,7 @@
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 3 |
-| Time Taken (hr) | 1 |
+| Time Taken (hr) | 2 |
 | Date Started | 2023-01-11 |
 | Date Completed | 2023-xx-xx |
 
@@ -83,6 +83,87 @@ A new data format for GSEA!
 
 ![image](https://user-images.githubusercontent.com/90292683/227740254-3b002a62-e362-48e4-afc9-fac5c52b9aef.png)
 
+# 8. Simple `RCy3` Tutorial
+
+The tutorial comes from [Cytoscape Automation in R using RCy3](https://cytoscape.org/cytoscape-tutorials/presentations/bioc2018_Rcy3_intro.html#/).
+
+For tutorial's explanation as video, check [lecture12_cytoscape_automation.mp4](https://q.utoronto.ca/courses/294979/files/24035561?module_item_id=4287898).
+
+```{r}
+BiocManager::install("RCy3")
+library(Rcy3)
+
+# List of cytoscape apps to install
+installation_responses <- c()
+
+# List of app to install
+cyto_app_toinstall <- c("clustermaker2", "enrichmentmap", "autoannotate", "wordcloud", "stringapp", "aMatReader")
+
+cytoscape_version <- unlist(strsplit( cytoscapeVersionInfo()['cytoscapeVersion'],split = "\\."))
+if(length(cytoscape_version) == 3 && as.numeric(cytoscape_version[1]>=3) 
+   && as.numeric(cytoscape_version[2]>=7)) {
+  for(i in 1:length(cyto_app_toinstall)) {
+    # Check to see if the app is installed.  Only install it if it hasn't been installed
+    if(!grep(commandsGET(paste("apps status app=\"", cyto_app_toinstall[i],"\"", sep="")), 
+             pattern = "status: Installed")) {
+      installation_response <-commandsGET(paste("apps install app=\"", 
+                                                cyto_app_toinstall[i],"\"", sep=""))
+      installation_responses <- c(installation_responses,installation_response)
+    } else {
+      installation_responses <- c(installation_responses,"already installed")
+  }
+}
+installation_summary <- data.frame(name = cyto_app_toinstall, 
+                                     status = installation_responses)
+```
+
+```
+# Make sure you are connected
+RCy3::cytoscapePing()
+
+# Confirm that Cytoscape is installed and opened
+RCy3::cytoscapeVersionInfo()
+
+# Browsing
+help(package=RCy3)
+RCy3::cyrestAPI() # CyREST API
+RCy3::commandsAPI() # Commands API
+commandsHelp("help") # Help on specific cytoscape command
+```
+
+```
+# Network construction
+nodes <- data.frame(id=c("node 0","node 1","node 2","node 3"),
+                                   group=c("A","A","B","B"), # categorical strings
+                                   score=as.integer(c(20,10,15,5)), # integers
+                                   stringsAsFactors=FALSE)
+edges <- data.frame(source=c("node 0","node 0","node 0","node 2"),
+                                   target=c("node 1","node 2","node 3","node 3"),
+                                   interaction=c("inhibits","interacts","activates","interacts"),  # optional
+                                   weight=c(5.1,3.0,5.2,9.9), # numeric
+                                   stringsAsFactors=FALSE)
+```
+<img src="https://user-images.githubusercontent.com/90292683/227820289-77b1dc7f-3f57-4be6-8bed-59e6d620f3ab.png" width="50%" height="60%">
+
+```
+# Create the network
+RCy3::createNetworkFromDataFrames(nodes,edges, title="my first network", collection="DataFrame Example")
+```
+
+```
+# Export an image of the network
+initial_network_png_file_name <- file.path(getwd(),"230_Isserlin_RCy3_intro", "images","initial_example_network.png")
+
+if(file.exists(initial_network_png_file_name)) {
+  # Cytoscape hangs waiting for user response if file already exists.  Remove it first
+  file.remove(initial_network_png_file_name)
+} 
+
+exportImage(initial_network_png_file_name, type = "png")
+```
+<img src="https://user-images.githubusercontent.com/90292683/227820663-318f6ea0-0e9a-4890-bddd-15ac452134c1.png" width="50%" height="60%">
+
+
 
 # Conclusion
 It's been a good journey.
@@ -91,4 +172,5 @@ It's been a good journey.
 * Data formats. GeneSetEnrichmentAnalysisWiki RSS. (n.d.). Retrieved March 25, 2023, from https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats 
 * GitKraken. (2022, November 14). GitHub download: How to download from github: Repos, folders, &amp; files. GitKraken. Retrieved March 21, 2023, from https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20. 
 * Isserlin, Ruth. 2023. “BCB420 Lecture 7 Notes about RMarkdown.” https://q.utoronto.ca/courses/294979/files/24035549?module_item_id=4448907.
+* Isserlin, Ruth. 2023. “BCB420 Lecture 12 Notes about Cytoscape Automation.” https://q.utoronto.ca/courses/294979/files/24035561?module_item_id=4287898.
 * Tables generator. (n.d.). Retrieved March 21, 2023, from https://www.tablesgenerator.com/ 
