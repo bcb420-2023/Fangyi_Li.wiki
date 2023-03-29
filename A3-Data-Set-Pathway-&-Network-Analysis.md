@@ -14,7 +14,9 @@
 | Date Started | 2023-03-21 |
 | Date Completed | 2023-xx-xx |
 
-# Packages
+# Setup
+
+## Packages
 
 ```{r}
 # Old packages
@@ -39,6 +41,35 @@ library(VennDiagram)
 BiocManager::install("RCy3")
 library(Rcy3) # Cytoscape automation
 ```
+
+## Docker Image (with GSEA)
+Base image that you can use to run EM pipeline R notebooks.
+
+1. Clone the Cytoscape_workflows repository (if you want to run this docker with example code).
+```
+git clone https://github.com/BaderLab/Cytoscape_workflows.git
+```
+2. Run the image
+```
+docker run -v ${PWD}:/home/rstudio/projects -e PASSWORD=password -p 8787:8787 --add-host "localhost:###.###.###.###" risserlin/em_base_image
+```
+* Update the localhost to map to your current IP address.
+* Map your current working directory to the docker. (If you are using the cytoscpae workflow examples use "$(pwd)"/Cytoscape_workflows as the base directory.
+* Once the container is running, in your web browser, go to localhost:8787 and login with the username=`rstudio` , password=`password`.
+
+What should be in the directory:
+
+* Your rank file
+* `Protocol2_createEM.Rmd` - RNotebook with EM pipeline. You will need to substitute `host_machine_dir` parameter at the top of the notebook with the full path to the current directory that you mapped to the docker.
+  * For example, at the top of the notebook, I set - `host_machine_dir: /Users/ruthisserlin/fake_em_dir`
+
+If you are using the Cytoscape_workflows:
+
+1. Navigate to `projects/EnrichtmentMapPipeline`
+2. Open `Protocol2_createEM.Rmd`
+3. Run notebook.
+* When running GSEA make sure the directory to GSEA shell script is set in the notebook param section to:
+  * `gsea_jar: /home/rstudio/GSEA_4.1.0/gsea-cli.sh`
 
 # Non-thresholded Gene Set Enrichment Analysis
 
