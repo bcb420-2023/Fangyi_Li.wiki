@@ -54,7 +54,7 @@ git clone https://github.com/BaderLab/Cytoscape_workflows.git
 docker run -v ${PWD}:/home/rstudio/projects -e PASSWORD=password -p 8787:8787 --add-host "localhost:###.###.###.###" risserlin/em_base_image
 ```
 * Update the localhost to map to your current IP address.
-* Map your current working directory to the docker. (If you are using the cytoscpae workflow examples use "$(pwd)"/Cytoscape_workflows as the base directory.
+* Map your current working directory to the docker. (If you are using the cytoscpae workflow examples use `"$(pwd)"/Cytoscape_workflows` as the base directory.
 * Once the container is running, in your web browser, go to localhost:8787 and login with the username=`rstudio` , password=`password`.
 
 What should be in the directory:
