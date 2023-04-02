@@ -73,6 +73,13 @@ If you are using the Cytoscape_workflows:
 
 # Non-thresholded Gene Set Enrichment Analysis
 
+## `fgsea` Bug
+During using `fgsea`, I attempted to have this bug:
+
+`Error in preparePathwaysAndStats(pathways, stats, minSize, maxSize, gseaParam, ...): Not all stats values are finite numbers`
+
+So, I have to remove the infinite values in my gene list.
+
 ## Questions
 1. What method did you use? What genesets did you use? Make sure to specify versions and cite your methods.
 2. Summarize your enrichment results.
