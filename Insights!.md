@@ -163,7 +163,9 @@ exportImage(initial_network_png_file_name, type = "png")
 ```
 <img src="https://user-images.githubusercontent.com/90292683/227820663-318f6ea0-0e9a-4890-bddd-15ac452134c1.png" width="50%" height="60%">
 
+# 9. ~Strikeout~
 
+Use `~text~` to express strikeout in Markdown!
 
 # Conclusion
 It's been a good journey.
