@@ -1,13 +1,13 @@
 # Objectives 
 - [x] This is used for storing insights during the course
-- [ ] Course finished
+- [x] Course finished
 
 | Duration |  |
 | - | - |
 | Time Estimated (hr) | 3 |
-| Time Taken (hr) | 2 |
+| Time Taken (hr) | 5 |
 | Date Started | 2023-01-11 |
-| Date Completed | 2023-xx-xx |
+| Date Completed | 2023-04-04 |
 
 # 1. Command Cheatsheet
 ```
@@ -167,12 +167,50 @@ exportImage(initial_network_png_file_name, type = "png")
 
 Use `~text~` to express strikeout in Markdown!
 
+# 10. Gene Editing in Breast Cancer
+
+Paper 1: [CRISPR/Cas9 system in breast cancer therapy: advancement, limitations and future scope](https://cancerci.biomedcentral.com/articles/10.1186/s12935-022-02654-3)
+
+* CRISPR/Cas9 is a powerful gene editing technology that has the potential to revolutionize cancer therapy.
+* The CRISPR/Cas9 system can be used to selectively target and disable genes that promote tumor growth in breast cancer cells.
+* One of the main limitations of the CRISPR/Cas9 system is off-target effects, which can cause unintended mutations in non-targeted genes.
+* The authors suggest that one way to minimize off-target effects is to use alternative CRISPR/Cas9 variants, such as the CRISPR/Cpf1 system, which has been shown to have lower off-target effects.
+* Another limitation of the CRISPR/Cas9 system is delivery, as the system requires efficient delivery to the target cells to be effective.
+* The authors suggest that viral vectors and nanoparticle-based delivery systems may be useful for delivering CRISPR/Cas9 to breast cancer cells.
+* The paper also discusses some of the challenges associated with using CRISPR/Cas9 in a clinical setting, such as potential immune responses to the CRISPR/Cas9 system and the need for more rigorous safety testing.
+* Despite these challenges, the authors suggest that the CRISPR/Cas9 system holds great promise for breast cancer therapy, and that further research is needed to fully understand the potential of this technology.
+
+Paper 2: [New insights on CRISPR/Cas9-based therapy for breast Cancer](https://genesenvironment.biomedcentral.com/articles/10.1186/s41021-021-00188-0)
+
+* The CRISPR/Cas9 system can be used to specifically target and edit genes involved in breast cancer development, such as oncogenes and tumor suppressor genes.
+* The paper discusses different methods of delivering the CRISPR/Cas9 system to breast cancer cells, including viral vectors, nanoparticles, and electroporation.
+* One of the challenges of using the CRISPR/Cas9 system for breast cancer therapy is off-target effects, which can cause unintended mutations in non-targeted genes. The authors suggest using improved Cas9 enzymes and optimizing guide RNA design to reduce off-target effects.
+* The paper also discusses the potential of using CRISPR/Cas9 to sensitize breast cancer cells to chemotherapy and radiation therapy, as well as the potential of combining CRISPR/Cas9 with other gene therapy approaches.
+* The authors highlight the need for further research on the safety and efficacy of CRISPR/Cas9-based therapy for breast cancer, as well as the importance of developing efficient delivery systems and minimizing off-target effects.
+* The paper also discusses the potential ethical and societal implications of using gene editing technologies like CRISPR/Cas9 for cancer therapy.
+* Overall, the authors conclude that CRISPR/Cas9-based therapy holds great promise for breast cancer treatment and could potentially lead to more targeted and effective therapies in the future.
+
+# 11. Breast Cancer Statistics
+
+[Website for Breast Cancer Statistics](https://www.cdc.gov/cancer/breast/statistics/index.htm)
+
+Rate of New Cancers in the United States, 2019:
+
+<img src="https://user-images.githubusercontent.com/90292683/229926229-0c19e651-e9de-4876-b0cc-41565232ea35.png" width="50%" height="60%">
+
+Annual Rates of New Cancers, 1999-2019: 
+
+<img src="https://user-images.githubusercontent.com/90292683/229926662-3f91fccb-8352-4690-bd11-dc6ecc704ad5.png" width="50%" height="60%">
+
 # Conclusion
 It's been a good journey.
 
 # References
+* Centers for Disease Control and Prevention. (2022, June 6). Breast cancer statistics. Centers for Disease Control and Prevention. Retrieved April 4, 2023, from https://www.cdc.gov/cancer/breast/statistics/index.htm 
 * Data formats. GeneSetEnrichmentAnalysisWiki RSS. (n.d.). Retrieved March 25, 2023, from https://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/Data_formats 
 * GitKraken. (2022, November 14). GitHub download: How to download from github: Repos, folders, &amp; files. GitKraken. Retrieved March 21, 2023, from https://www.gitkraken.com/learn/git/github-download#:~:text=Click%20on%20the%20file%20you,the%20file%2C%20and%20select%20Save%20. 
 * Isserlin, Ruth. 2023. “BCB420 Lecture 7 Notes about RMarkdown.” https://q.utoronto.ca/courses/294979/files/24035549?module_item_id=4448907.
 * Isserlin, Ruth. 2023. “BCB420 Lecture 12 Notes about Cytoscape Automation.” https://q.utoronto.ca/courses/294979/files/24035561?module_item_id=4287898.
+* Karn, V., Sandhya, S., Hsu, W. et al. CRISPR/Cas9 system in breast cancer therapy: advancement, limitations and future scope. Cancer Cell Int 22, 234 (2022). https://doi.org/10.1186/s12935-022-02654-3
+* Sabit, H., Abdel-Ghany, S., Tombuloglu, H. et al. New insights on CRISPR/Cas9-based therapy for breast Cancer. Genes and Environ 43, 15 (2021). https://doi.org/10.1186/s41021-021-00188-0
 * Tables generator. (n.d.). Retrieved March 21, 2023, from https://www.tablesgenerator.com/ 
