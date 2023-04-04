@@ -169,7 +169,7 @@ Use `~text~` to express strikeout in Markdown!
 
 # 10. Gene Editing in Breast Cancer
 
-Paper 1: [CRISPR/Cas9 system in breast cancer therapy: advancement, limitations and future scope](https://cancerci.biomedcentral.com/articles/10.1186/s12935-022-02654-3)
+## 10.1 [CRISPR/Cas9 system in breast cancer therapy: advancement, limitations and future scope](https://cancerci.biomedcentral.com/articles/10.1186/s12935-022-02654-3)
 
 * CRISPR/Cas9 is a powerful gene editing technology that has the potential to revolutionize cancer therapy.
 * The CRISPR/Cas9 system can be used to selectively target and disable genes that promote tumor growth in breast cancer cells.
@@ -180,7 +180,7 @@ Paper 1: [CRISPR/Cas9 system in breast cancer therapy: advancement, limitations 
 * The paper also discusses some of the challenges associated with using CRISPR/Cas9 in a clinical setting, such as potential immune responses to the CRISPR/Cas9 system and the need for more rigorous safety testing.
 * Despite these challenges, the authors suggest that the CRISPR/Cas9 system holds great promise for breast cancer therapy, and that further research is needed to fully understand the potential of this technology.
 
-Paper 2: [New insights on CRISPR/Cas9-based therapy for breast Cancer](https://genesenvironment.biomedcentral.com/articles/10.1186/s41021-021-00188-0)
+## 10.2 [New insights on CRISPR/Cas9-based therapy for breast Cancer](https://genesenvironment.biomedcentral.com/articles/10.1186/s41021-021-00188-0)
 
 * The CRISPR/Cas9 system can be used to specifically target and edit genes involved in breast cancer development, such as oncogenes and tumor suppressor genes.
 * The paper discusses different methods of delivering the CRISPR/Cas9 system to breast cancer cells, including viral vectors, nanoparticles, and electroporation.
