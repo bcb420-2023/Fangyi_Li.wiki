@@ -1,6 +1,6 @@
 # About Me
 Welcome to the Fangyi Li's Wiki! 
-* 4th-year undergraduate specializing in Bioinformatics and Computational Biology @ U of T
+* A 4th-year undergraduate specializing in Bioinformatics and Computational Biology @ U of T
 * Contact me @ `fangyi.li@mail.utoronto.ca`
 
 # Journal Entries
